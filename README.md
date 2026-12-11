@@ -1,0 +1,1 @@
+`housing.csv` is a deterministic synthetic dataset generated for this project. Its values are illustrative only, not observations from real houses or a real estate market. Run `python -m src.generate_data` from the project root to recreate it.

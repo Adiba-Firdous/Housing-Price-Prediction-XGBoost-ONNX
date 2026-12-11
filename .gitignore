@@ -1,0 +1,14 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+outputs/models/*
+outputs/plots/*
+outputs/*.csv
+reports/*.json
+reports/*.csv
+!outputs/models/.gitkeep
+!outputs/plots/.gitkeep
+!reports/.gitkeep

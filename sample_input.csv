@@ -1,0 +1,6 @@
+area_sqft,bedrooms,bathrooms,age_years,distance_to_city_km,school_rating,crime_rate_index,garage_spaces,neighborhood_quality,has_garden
+784,1,1.3,2,4.86,8.1,1.12,1,5.2,1
+3352,4,3.4,23,14.11,6.5,3.29,1,5.0,0
+2904,6,4.0,60,13.85,8.3,0.11,2,8.4,0
+2095,5,2.7,39,10.16,4.6,1.62,1,1.2,1
+2073,3,2.2,40,14.39,8.7,1.61,0,8.8,0
